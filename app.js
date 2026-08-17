@@ -101,9 +101,7 @@ main()
     });
 
 
-// app.get("/",(req,res)=>{
-//     res.send("server working");
-// });
+app.get("/",listingController.index);
 
 //new route
 app.get("/listings/new",isLoggedIn,listingController.new
