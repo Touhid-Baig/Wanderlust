@@ -1,0 +1,40 @@
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    width: fit-content;
+}
+
+.star-rating input {
+    display: none;
+}
+
+.star-rating label {
+    font-size: 35px;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+/* Hover effect */
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: gold;
+}
+
+/* Selected stars */
+.star-rating input:checked ~ label {
+    color: gold;
+}
+.review-stars {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.filled-star {
+    color: gold;
+}
+
+.empty-star {
+    color: #ccc;
+}

@@ -1,0 +1,93 @@
+body{
+    
+display:flex;
+flex-direction: column;
+min-height: 100vh;
+}
+
+.container{
+    flex:1;
+}
+
+.navbar{
+    height:5rem;
+    background-color: whitesmoke;
+}
+.fa-house{
+    color:rgb(225, 20, 54);
+}
+.nav-link{
+    color:rgb(0, 0, 0) !important
+}
+
+.f-info-links a{
+    text-decoration: none;
+    color:black;
+}
+
+.f-info-links a:hover{
+    text-decoration: underline;
+    color:black;
+}
+
+
+.f-info-socials,
+.f-info-links,
+.f-info-brand{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    width:100%;
+    font-size: 1.2rem;
+}
+
+.f-info-socials i{
+   margin-right: 1rem;
+}
+
+.f-info{
+    text-align: center;
+    height:8rem;
+    background-color: antiquewhite;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: space-evenly;
+}
+
+.listing-card{
+    border:none !important;
+    margin-bottom: 2rem;
+}
+
+.card-img-top{
+    border-radius: 1rem;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+
+.card-body{
+    padding:0 !important;
+}
+
+.listing-link {
+    text-decoration: none;
+}
+
+.card-img-top:hover{
+    transform:translate3D(-15px) scale(1.05);
+    box-shadow: 0 10px 20px gray;
+}
+
+.btn{
+    background-color: rgb(237, 87, 137) !important;
+    border:none !important;
+}
+
+.show-img{
+    height:30vh;
+}
+
+.btns{
+    display:flex;
+}
